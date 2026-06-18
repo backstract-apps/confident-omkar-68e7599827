@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: confident-omkar-68e7599827-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: confident-omkar-68e7599827
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
